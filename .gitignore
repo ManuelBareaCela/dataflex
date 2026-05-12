@@ -1,0 +1,11 @@
+# Credenciales y claves locales — no publicar
+AppSrc/LoginEncryptionKey.inc
+Data/DFConnId.ini
+
+# Archivo bloqueado por el IDE DataFlex Studio
+IdeSrc/Workspace.loc
+
+# Registros generados
+*.log
+Data/ODBC_DRV.log
+Data/reindex.log

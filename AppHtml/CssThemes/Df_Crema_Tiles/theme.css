@@ -1,0 +1,158 @@
+@charset 'UTF-8';
+
+/*
+   Tema crema compacto pensado para un tablero con 4 tiles (WebGroup "TilesGroup" + WebHTMLBox "Tile").
+   Hereda todos los controles desde Df_Web_Creme y ajusta paleta + dashboard.
+*/
+@import url("../Df_Web_Creme/theme.css");
+
+:root {
+    /* Fondos crema cálidos */
+    --df-MainDark: #ebe3d7;
+    --df-MainRegular: #f5f0e6;
+    --df-MainLight: #fdfaf5;
+
+    /* Acentos suaves (oliva dorado) */
+    --df-IconColor: #8b7355;
+    --df-Highlight: #9a8b6e;
+    --df-WebMenuToolbarOnHoverColor: #d4c4a8;
+
+    /* Texto y grises cálidos */
+    --df-Grayscale1: #3d3428;
+    --df-Grayscale2: #5c5246;
+    --df-Grayscale3: #7a7065;
+    --df-Grayscale4: #9a9288;
+    --df-Grayscale5: #b8aea2;
+    --df-Grayscale7: #e8dfd2;
+    --df-Grayscale8: #f2ebe0;
+    --df-Grayscale9: #f7f2ea;
+    --df-Grayscale10: #fdf9f4;
+    --df-Grayscale11: #fffcf7;
+
+    --cream-tile-shadow: rgba(61, 52, 40, 0.08);
+    --cream-tile-shadow-hover: rgba(61, 52, 40, 0.14);
+    --cream-tile-border: #e5dccf;
+}
+
+#df_load_test {
+    height: 10px;
+}
+
+body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: var(--df-Grayscale1);
+}
+
+/* --- Distribución 2×2 para cuatro tiles (responsive) --- */
+
+.TilesGroup {
+    margin-top: 28px;
+}
+
+.TilesGroup > .WebCon_Inner {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 24px 20px 28px !important;
+    background: transparent !important;
+}
+
+.df-ModeMobile .TilesGroup.WebGroup > .WebCon_Inner {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px 12px !important;
+}
+
+.TilesGroup .WebControl > .WebCon_Inner {
+    margin: 0;
+}
+
+/* Tarjetas tile */
+
+.Tile .WebCon_Sizer {
+    box-sizing: border-box;
+    height: 138px;
+    margin: 0;
+    cursor: pointer;
+    border-radius: 14px;
+    border: 1px solid var(--cream-tile-border);
+    background: linear-gradient(145deg, var(--df-Grayscale11) 0%, var(--df-Grayscale9) 100%);
+    color: var(--df-Grayscale1);
+    box-shadow:
+        0 1px 2px var(--cream-tile-shadow),
+        0 8px 24px var(--cream-tile-shadow);
+    transition:
+        transform 0.22s ease,
+        box-shadow 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.Tile .WebCon_Sizer:hover {
+    transform: translateY(-3px);
+    border-color: var(--df-Highlight);
+    box-shadow:
+        0 2px 6px var(--cream-tile-shadow-hover),
+        0 14px 32px var(--cream-tile-shadow-hover);
+}
+
+.Tile.LightAlternate .WebCon_Sizer {
+    background: linear-gradient(145deg, #faf6ef 0%, #f3ece0 100%);
+}
+
+.Tile.DarkAlternate .WebCon_Sizer {
+    background: linear-gradient(145deg, #ebe3d7 0%, #dfd5c8 100%);
+}
+
+.Tile.Dark .WebCon_Sizer {
+    background: linear-gradient(145deg, #d8cfc2 0%, #cbc0b0 100%);
+    color: var(--df-Grayscale1);
+}
+
+.Tile .Tile_Title {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-align: center;
+    position: relative;
+    top: 38px;
+    overflow: hidden;
+    color: var(--df-Grayscale1);
+}
+
+.Tile .Tile_Subtitle {
+    font-size: 12px;
+    text-align: center;
+    position: relative;
+    top: 42px;
+    overflow: hidden;
+    color: var(--df-Grayscale3);
+    font-weight: 400;
+}
+
+.Tile .Tile_Baseline {
+    font-size: 12px;
+    text-align: center;
+    position: relative;
+    top: 72px;
+    color: var(--df-Grayscale3);
+}
+
+.Tile .Tile_Icon {
+    font-size: 52px;
+    text-align: center;
+    position: relative;
+    top: 22px;
+    color: var(--df-IconColor);
+}
+
+.Tile .Tile_TextUnderIcon {
+    font-size: 12px;
+    text-align: center;
+    position: relative;
+    top: 26px;
+    color: var(--df-Grayscale2);
+}

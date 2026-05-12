@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo — 4 tiles (tema crema)</title>
+    <link href="../../DfEngine/system.css" rel="stylesheet" type="text/css">
+    <link href="theme.css" rel="stylesheet" type="text/css">
+    <style>
+        html, body { height: 100%; margin: 0; }
+        .demo-wrap {
+            min-height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body class="Df_Crema_Tiles">
+<!-- Requiere #df_load_test para comprobar que el tema cargó correctamente -->
+<div id="df_load_test"></div>
+
+<div class="demo-wrap WebApp WebContainer">
+    <div class="WebCon_Sizer" style="width: 100%; max-width: 640px;">
+        <!-- WebGroup psCSSClass = "TilesGroup" -->
+        <div class="WebGroup TilesGroup">
+            <div class="WebCon_Inner">
+                <!-- Cada uno: WebHTMLBox psCSSClass = "Tile" -->
+                <div class="WebControl Tile WebHtmlBox WebContainer">
+                    <div class="WebCon_Inner">
+                        <div class="WebCon_Sizer">
+                            <div class="Tile_Title">Partidos</div>
+                            <div class="Tile_Subtitle">Calendario y resultados</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="WebControl Tile WebHtmlBox WebContainer">
+                    <div class="WebCon_Inner">
+                        <div class="WebCon_Sizer">
+                            <div class="Tile_Title">Equipos</div>
+                            <div class="Tile_Subtitle">Plantillas y estadísticas</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="WebControl Tile WebHtmlBox WebContainer">
+                    <div class="WebCon_Inner">
+                        <div class="WebCon_Sizer">
+                            <div class="Tile_Title">Estadio</div>
+                            <div class="Tile_Subtitle">Aforo y ubicación</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="WebControl Tile WebHtmlBox WebContainer">
+                    <div class="WebCon_Inner">
+                        <div class="WebCon_Sizer">
+                            <div class="Tile_Title">Configuración</div>
+                            <div class="Tile_Subtitle">Preferencias de la app</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
